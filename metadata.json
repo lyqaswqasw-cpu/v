@@ -1,0 +1,8 @@
+{
+  "name": "+90",
+  "description": "+90 - منصتك الترفيهية والتفاعلية المتكاملة باحترافية عالية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
